@@ -657,7 +657,7 @@ We know you are busy running a factory. If you click **Maybe Later**:
 ## 3. Public Testimonials (Optional)
 We believe that the best way to help other factory managers is through real reviews from people like you.
 
-If you leave a **4-star or 5-star rating**, we may feature your review in the **"Trusted by factory teams"** section on our public homepage (`manufacturing.bhavu.co`).
+If you leave a **4-star or 5-star rating**, we may feature your review in the **"Trusted by factory teams"** section on our public homepage (`mfgbicopilot.com`).
 * **Privacy Guarantee:** We will only display your **First Name, Last Initial** (e.g., *Rahul S.*) and your **Company Name**.
 * **Never Displayed:** Your email address, phone number, or specific factory data will **never** be shared or made public.
 * **Low Ratings:** If you leave a 1, 2, or 3-star review, it will remain 100% private and will only be seen by our internal product team to help us fix the issues.

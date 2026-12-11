@@ -2,7 +2,7 @@
 
    **✨ Launch the Live App
 
-<a href="https://manufacturing.bhavu.co/" target="_blank" style="background-color: #2F80ED; color: white; padding: 12px 24px; text-decoration: none; border-radius: 4px; font-weight: bold; display: inline-block; margin-bottom: 20px;"> Open Live App →</a>
+<a href="https://mfgbicopilot.com/" target="_blank" style="background-color: #2F80ED; color: white; padding: 12px 24px; text-decoration: none; border-radius: 4px; font-weight: bold; display: inline-block; margin-bottom: 20px;"> Open Live App →</a>
 
 
 ### AI-Powered Manufacturing Analytics and Decision Support
@@ -198,15 +198,15 @@ in your deployment.
 
 ## Sample Factory Data
 Download this sample file to test the app immediately:
-- [Download Production Log (CSV)](docs/data/production_log.csv)
-- [Download DownTime Log (CSV)](docs/data/downtime_log.csv)
-- [Download Scrap Log(CSV)](docs/data/scrap_log.csv)
+- [Download Production Log (CSV)](data/production_log.csv)
+- [Download DownTime Log (CSV)](data/downtime_log.csv)
+- [Download Scrap Log(CSV)](data/scrap_log.csv)
 
 ## Quick Start Guide
 
 Get up and running with Manufacturing BI Copilot in less than 2 minutes:
 
-1. **Launch the Platform:** Open the [Live Application](https://manufacturing.bhavu.co) in your browser.
+1. **Launch the Platform:** Open the [Live Application](https://mfgbicopilot.com/) in your browser.
 2. **Access the Demo Environment:** Click **"Demo"** on the main dashboard screen to explore pre-loaded factory data safely.
 3. **Upload Your First Dataset:** Navigate to the **Upload Data** tab and drag-and-drop any supported Excel or CSV production log.
 4. **Ask the AI Assistant:** Type your first operational question into the chat console: *"What was our primary production anomaly last week?"*
@@ -235,9 +235,9 @@ manufacturing operations and data analysis, including:
 
 Want to explore Manufacturing BI Copilot?
 
-- **Live Application:** https://manufacturing.bhavu.co/
+- **Live Application:** https://mfgbicopilot.com/
 - **Request a Demo:** [💬 Chat with Us on WhatsApp](https://wa.me/917709453058?text=Hi%2C%20I%27d%20like%20to%20request%20a%20demo%20of%20Manufacturing%20BI%20Copilot.)
-- **Product Website:** https://manufacturing.bhavu.co/
+- **Product Website:** https://mfgbicopilot.com/
 
 Replace these placeholders with working links before publishing.
 
@@ -263,7 +263,7 @@ For details, refer to the verified security documentation.
 
 For product inquiries, feedback, or demonstration requests:
 
-- **Website:** https://manufacturing.bhavu.co/
+- **Website:** https://mfgbicopilot.com/
 - **Request a Demo:** [💬 Chat with Us on WhatsApp](https://wa.me/917709453058?text=Hi%2C%20I%27d%20like%20to%20request%20a%20demo%20of%20Manufacturing%20BI%20Copilot.)
 
 Do not submit confidential manufacturing data, credentials,
