@@ -153,3 +153,30 @@ The following controls should be verified against the deployed application befor
 **Security objective:** Protect manufacturing business information through consistent authorization, tenant isolation, secure authentication, controlled AI processing, and ongoing verification.
 
 ---
+## Audit Logbook (Security & Compliance)
+
+### Overview
+The Audit Logbook is an immutable chronological record of all critical actions taken within the system (logins, data uploads, billing changes).
+
+### 1. The UI
+*   Located at **Logbook → View Audit Trail**.
+*   Displays a high-density table with Monospaced timestamps, actor email, action slug (e.g., `data.upload.success`), and IP address.
+*   **Status Badges:** Success (Green), Warning (Amber), Error (Red).
+
+### 2. Expandable JSON Payload
+*   Clicking any row slides open a drawer on the right side of the screen.
+*   It shows the exact JSON payload of the event (e.g., the filename and row count of an upload), making it easy for developers to debug issues.
+
+### 3. How to Log an Event (Developer Guide)
+To add a new log, call the Prisma create method inside your API route:
+```ts
+await prisma.auditLog.create({
+  data: {
+    companyId,
+    actor: user.email,
+    action: "settings.update",
+    ipAddress: req.headers.get("x-forwarded-for") || "127.0.0.1",
+    status: "SUCCESS",
+    payload: { updatedField: "company_name" },
+  }
+});

@@ -428,7 +428,7 @@ The user should verify the underlying cause before making operational changes.
 
 ---
 
-# 10. Factory Calendar & Off-Day Management
+<!-- # 10. Factory Calendar & Off-Day Management
 
 ## Overview
 Manufacturing companies do not all operate 24/7. Some factories close on Sundays, others operate on a 5-day work week, and some require temporary shutdowns for maintenance, festivals, or emergencies. 
@@ -541,9 +541,9 @@ if (company && !isFactoryOpen(company, planDate)) {
     // ... returns a paused plan with status "APPROVED"
   });
 }
-```
+``` -->
 
-# 11. Troubleshooting Guide
+# 10. Troubleshooting Guide
 
 This section should help users resolve common problems without contacting support for every issue.
 
@@ -562,7 +562,7 @@ Add actual error messages and screenshots as you learn which issues users encoun
 
 ---
 
-# 12. Frequently Asked Questions (FAQ)
+# 11. Frequently Asked Questions (FAQ)
 
 The FAQ should address questions users commonly ask.
 
@@ -598,7 +598,7 @@ List the integrations that are actually supported and explain their setup requir
 
 ---
 
-# 13. Glossary
+# 12. Glossary
 
 Include simple explanations of important manufacturing and analytics terms.
 
@@ -617,7 +617,7 @@ Include simple explanations of important manufacturing and analytics terms.
 
 ---
 
-# 14. Share Your Feedback
+# 13. Share Your Feedback
 
 ## Overview
 At Manufacturing BI Copilot, we are constantly working to improve your experience. Because every factory operates differently, your feedback is the most valuable tool we have to make the platform better for you.
